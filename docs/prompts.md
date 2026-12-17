@@ -17,7 +17,7 @@ Invoke one:
 ```bash
 curl -X POST https://mcp.memestack.ai/mcp \
   -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":2,"method":"prompts/get","params":{"name":"search_memes","arguments":{"topic":"bitcoin inflation"}}}'
+  -d '{"jsonrpc":"2.0","id":2,"method":"prompts/get","params":{"name":"search_memes","arguments":{"topic":"inflation chart"}}}'
 ```
 
 ---
@@ -26,7 +26,7 @@ curl -X POST https://mcp.memestack.ai/mcp \
 
 Search MemeStack for memes, infographics, or visual content on any topic.
 
-- **Required**: `topic` — what to search for (e.g. `"Bitcoin inflation"`, `"Pepe frog"`).
+- **Required**: `topic` — what to search for (e.g. `"inflation chart"`, `"Pepe frog"`).
 
 ## `trending_images`
 

@@ -19,7 +19,7 @@ Rights and match quality (server 1.4.0): every image the API describes carries `
 Search the gallery. Runs semantic AI + keyword matching in parallel and merges results.
 
 - **Required**: `query` (string). Alias `q` accepted — matches the REST `?q=` convention.
-- **Optional**: `tag` (single tag slug), `tags` (comma-separated AND-filter, e.g. `"bitcoin,meme"`), `limit` (1–50, default 10), `offset`, `sort` (`newest` | `popular` | `oldest`; omit for relevance ranking), `publisher_only` (boolean — only charts imported from Our World in Data, USDA ERS, Eurostat or the EEA).
+- **Optional**: `tag` (single tag slug), `tags` (comma-separated AND-filter, e.g. `"reaction,meme"`), `limit` (1–50, default 10), `offset`, `sort` (`newest` | `popular` | `oldest`; omit for relevance ranking), `publisher_only` (boolean — only charts imported from Our World in Data, USDA ERS, Eurostat or the EEA).
 - **Returns**: `{ images: [...], total, citations_combined }`. Each image has caption, simplified tag array, zap stats, `thumbnail_url`, `canonical_url`, `page_url`, and a per-image `citation` block.
 
 ### `search_charts` *(free)*
@@ -104,7 +104,7 @@ Browse images for a specific tag. Returns the tag profile (description, stats) a
 
 ### `browse_by_category` *(free)*
 
-Get a category and its featured images. Categories group related tags — e.g. "charts", "memes", "lightning-network".
+Get a category and its featured images. Categories group related tags — e.g. "memes", "data-visualization", "politics".
 
 - **Required**: `category` (slug).
 
