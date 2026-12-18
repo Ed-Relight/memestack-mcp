@@ -9,7 +9,9 @@
     "url": "https://memestack.ai"
   },
   "homepage": "https://memestack.ai/mcp-server",
+  "privacyPolicyUrl": "https://memestack.ai/privacy",
   "repository": "https://github.com/Ed-Relight/memestack-mcp",
   "license": "MIT",
-  "keywords": ["memes", "charts", "infographics", "image search", "ocr", "citations", "mcp"]
+  "keywords": ["memes", "charts", "infographics", "image search", "ocr", "citations", "mcp"],
+  "icon": ".claude-plugin/icon.png"
 }
